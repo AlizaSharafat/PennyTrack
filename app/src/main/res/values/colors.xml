@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF121213</color>
+    <color name="surface">#FF1C1C1E</color>
+    <color name="surface_high">#FF262628</color>
+    <color name="surface_higher">#FF303033</color>
+    <color name="dialog_bg">#FF1E1E20</color>
+    <color name="stroke">#FF34343A</color>
+    <color name="track">#FF2C2C30</color>
+
+    <color name="text_primary">#FFF2F2F4</color>
+    <color name="text_secondary">#FF9C9CA3</color>
+    <color name="text_tertiary">#FF6C6C73</color>
+
+    <color name="income_green">#FF86D3A4</color>
+    <color name="income_green_bg">#FF1E3528</color>
+    <color name="expense_red">#FFF2A19A</color>
+    <color name="expense_red_bg">#FF3A2321</color>
+    <color name="warning_amber">#FFF2C46D</color>
+    <color name="warning_amber_bg">#FF3A3020</color>
+    <color name="info_blue">#FF8AB4F8</color>
+    <color name="info_blue_bg">#FF1E2A3D</color>
+
+    <color name="accent_light">#FFCDEFD9</color>
+    <color name="on_accent">#FF10251A</color>
+    <color name="chart_gray">#FF4A4A50</color>
+
+    <color name="chart_1">#FF86D3A4</color>
+    <color name="chart_2">#FFB9E2C8</color>
+    <color name="chart_3">#FFF2A19A</color>
+    <color name="chart_4">#FF8E8E93</color>
+    <color name="chart_5">#FFF2C46D</color>
+    <color name="chart_6">#FF8AB4F8</color>
+    <color name="chart_7">#FFC3A6F2</color>
+    <color name="chart_8">#FF6FD3D3</color>
+
+    <color name="launcher_bg">#FF121213</color>
+</resources>

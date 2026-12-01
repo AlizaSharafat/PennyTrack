@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PennyTrack" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/income_green</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryContainer">@color/income_green_bg</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/income_green</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/surface_high</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+        <item name="colorError">@color/expense_red</item>
+        <item name="colorOnError">@color/on_accent</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorSurface">@color/bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/dialog_bg</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_high</item>
+        <item name="colorOutline">@color/stroke</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_tertiary</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.PennyTrack.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.PennyTrack.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurfaceContainerHigh">@color/dialog_bg</item>
+        <item name="colorPrimary">@color/income_green</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.PennyTrack.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.PennyTrack.DialogButton.Muted</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.PennyTrack.DialogButton</item>
+    </style>
+
+    <style name="Widget.PennyTrack.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/income_green</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.PennyTrack.DialogButton.Muted">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+</resources>

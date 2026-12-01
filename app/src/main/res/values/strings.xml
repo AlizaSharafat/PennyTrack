@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PennyTrack</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_debit">Debit</string>
+    <string name="tab_credit">Credit</string>
+    <string name="tab_budget">Budget</string>
+    <string name="tab_reports">Reports</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_close">Close</string>
+    <string name="action_create">Create</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_login">Log in</string>
+    <string name="action_logout">Log out</string>
+    <string name="action_next_month">Next month</string>
+    <string name="action_ok">OK</string>
+    <string name="action_previous_month">Previous month</string>
+    <string name="action_register">Create account</string>
+    <string name="action_save">Save</string>
+    <string name="action_update">Update</string>
+
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to see your balance, budgets and reports.</string>
+    <string name="login_no_account">New to PennyTrack?</string>
+    <string name="login_create_account">Create an account</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="reset_title">Reset password</string>
+    <string name="reset_message">Enter the email you registered with and we will send you a link to set a new password.</string>
+    <string name="reset_send">Send link</string>
+    <string name="reset_sent">Reset link sent to %1$s</string>
+
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Your records are stored privately and synced to every device you log in on.</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_welcome">Welcome to PennyTrack, %1$s</string>
+
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_account_name">Account name</string>
+    <string name="helper_password">At least 6 characters</string>
+    <string name="helper_account_name">For example: Meezan Current Account or Cash Wallet</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+
+    <string name="error_name">Enter your full name</string>
+    <string name="error_email">Enter a valid email address</string>
+    <string name="error_email_taken">An account with this email already exists</string>
+    <string name="error_password_required">Enter your password</string>
+    <string name="error_password_length">Use at least %1$d characters</string>
+    <string name="error_password_match">Passwords do not match</string>
+    <string name="error_password_weak">Choose a stronger password</string>
+    <string name="error_gender">Select a gender</string>
+    <string name="error_age">Enter an age between %1$d and %2$d</string>
+    <string name="error_account_name">Enter an account name</string>
+    <string name="error_login_failed">Incorrect email or password</string>
+    <string name="error_network">No internet connection. Check your network and try again.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_amount">Enter an amount greater than zero</string>
+    <string name="error_category">Select a category</string>
+    <string name="error_category_name">Category name cannot be empty</string>
+    <string name="error_category_exists">A category with this name already exists</string>
+    <string name="error_budget_value">Enter a valid budget or leave it empty</string>
+    <string name="error_budget_increase">The new budget must be higher than %1$s</string>
+
+    <string name="home_default_name">there</string>
+    <string name="home_total_balance">Total balance</string>
+    <string name="home_net_month">%1$s net this month</string>
+    <string name="home_income">Income</string>
+    <string name="home_expenses">Expenses</string>
+    <string name="home_add_income">Add income</string>
+    <string name="home_add_expense">Add expense</string>
+    <string name="home_monthly_spending">Monthly spending</string>
+    <string name="home_recent_transactions">Recent transactions</string>
+    <string name="home_recent_empty">No transactions yet. Use Add income or Add expense to record your first one.</string>
+    <string name="this_month">This month</string>
+    <string name="label_spent">Spent</string>
+    <string name="label_budget">Budget</string>
+    <string name="label_actual">Actual</string>
+    <string name="label_remaining">Remaining</string>
+    <string name="not_set">Not set</string>
+
+    <string name="debit_title">Debit</string>
+    <string name="debit_subtitle">Know where your money goes.</string>
+    <string name="debit_add">Add expense</string>
+    <string name="debit_search_hint">Search expenses</string>
+    <string name="debit_empty">No expenses recorded yet. Tap Add expense to record your first one.</string>
+    <string name="debit_summary_label">Total spent this month</string>
+    <string name="monthly_budget">Monthly budget</string>
+    <string name="no_budget_this_month">No budgets set for this month</string>
+
+    <string name="credit_title">Credit</string>
+    <string name="credit_subtitle">Track money coming in.</string>
+    <string name="credit_add">Add income</string>
+    <string name="credit_search_hint">Search income</string>
+    <string name="credit_empty">No income recorded yet. Tap Add income to record your first payment.</string>
+    <string name="credit_summary_label">Total income this month</string>
+    <string name="credit_spent_this_month">Spent this month</string>
+    <string name="credit_income_used">%1$d%% of income spent</string>
+    <string name="credit_no_income">No income recorded this month</string>
+
+    <string name="remaining_percent_left">Remaining (%1$d%% left)</string>
+    <string name="percent_utilized">%1$d%% utilized</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="amount_remaining">%1$s remaining</string>
+    <string name="amount_over">%1$s over</string>
+
+    <string name="chip_all">All</string>
+    <string name="chip_category">Category</string>
+    <string name="chip_month">Month</string>
+    <string name="chip_date">Date</string>
+    <string name="sort_by">Sort by</string>
+    <string name="all_categories">All categories</string>
+    <string name="all_months">All months</string>
+    <string name="choose_other_month">Choose another month</string>
+    <string name="filter_by_category">Filter by category</string>
+    <string name="filter_by_month">Filter by month</string>
+    <string name="filter_summary_filtered">Showing %1$d of %2$d · Total %3$s</string>
+    <string name="no_matching_transactions">No transactions match your search or filters.</string>
+    <string name="transaction_subtitle">%1$s · %2$s</string>
+    <string name="type_credit">Credit</string>
+    <string name="type_debit">Debit</string>
+    <string name="type_credit_long">Credit · Income</string>
+    <string name="type_debit_long">Debit · Expense</string>
+
+    <string name="form_new_expense">New expense</string>
+    <string name="form_new_income">New income</string>
+    <string name="form_edit_expense">Edit expense</string>
+    <string name="form_edit_income">Edit income</string>
+    <string name="form_save_expense">Save expense</string>
+    <string name="form_save_income">Save income</string>
+    <string name="form_total_amount">Total amount</string>
+    <string name="currency_prefix">Rs.</string>
+    <string name="hint_amount">0</string>
+    <string name="hint_description">Optional description</string>
+    <string name="label_account">Account</string>
+    <string name="label_category">Category</string>
+    <string name="label_date">Date</string>
+    <string name="label_note">Note</string>
+    <string name="label_description">Description</string>
+    <string name="select_category">Select category</string>
+    <string name="create_new_category">Create new category</string>
+    <string name="create_new_category_hint">Custom name, icon and budget</string>
+    <string name="form_budget_title">%1$s budget · %2$s</string>
+    <string name="form_budget_value">%1$s / %2$s</string>
+    <string name="form_spent_so_far">Spent this month: %1$s</string>
+    <string name="form_after_expense">After this expense: %1$s (%2$d%%)</string>
+    <string name="expense_saved">Expense saved</string>
+    <string name="expense_updated">Expense updated</string>
+    <string name="income_saved">Income saved</string>
+    <string name="income_updated">Income updated</string>
+    <string name="transaction_discarded">Transaction discarded</string>
+    <string name="transaction_deleted">Transaction deleted</string>
+    <string name="no_description">No description</string>
+    <string name="delete_expense_title">Delete expense?</string>
+    <string name="delete_income_title">Delete income?</string>
+    <string name="delete_transaction_message">%1$s · %2$s on %3$s will be removed from all summaries and reports.</string>
+
+    <string name="category_new_expense">New expense category</string>
+    <string name="category_new_income">New income category</string>
+    <string name="label_category_name">Name</string>
+    <string name="hint_category_name">e.g. Groceries</string>
+    <string name="label_icon">Icon</string>
+    <string name="label_category_budget">Monthly budget (optional)</string>
+    <string name="hint_budget_amount">Amount in Rs.</string>
+    <string name="category_budget_hint_debit">If you enter a budget, it is set for %1$s and used to prefill future months.</string>
+    <string name="category_budget_hint_credit">Saved with the category for reference.</string>
+    <string name="category_created">%1$s category created</string>
+    <string name="category_default_budget">Default budget %1$s</string>
+
+    <string name="warning_title">Budget limit exceeded</string>
+    <string name="warning_message">This expense takes your %1$s spending past its budget for %2$s.</string>
+    <string name="warning_budget">Monthly budget</string>
+    <string name="warning_previous">Previous spending</string>
+    <string name="warning_this_expense">This expense</string>
+    <string name="warning_resulting">Resulting spending</string>
+    <string name="warning_over_by">Over budget by</string>
+    <string name="warning_change_budget">Change budget</string>
+    <string name="warning_proceed">Proceed anyway</string>
+    <string name="change_budget_message">The current %1$s budget is %2$s. After this expense, spending will be %3$s. Enter a higher budget.</string>
+    <string name="hint_new_budget">New monthly budget</string>
+    <string name="budget_updated_to">%1$s budget updated to %2$s</string>
+
+    <string name="budget_title">Budget</string>
+    <string name="budget_subtitle">Set limits. Stay in control.</string>
+    <string name="budget_total_allocated">Total allocated</string>
+    <string name="budget_total_spent">Total spent</string>
+    <string name="budget_overall_spend">Overall spend</string>
+    <string name="budget_category_allocation">Category allocation</string>
+    <string name="budget_add">Set new budget</string>
+    <string name="budget_empty">No budgets set for %1$s. Tap Set new budget to plan your spending.</string>
+    <string name="budget_spent_of">Spent: %1$s / %2$s</string>
+    <string name="budget_remaining_label">remaining</string>
+    <string name="budget_over_limit">over limit</string>
+    <string name="budget_tag_near">Near limit</string>
+    <string name="budget_tag_over">Over limit</string>
+    <string name="budget_tag_reached">Limit reached</string>
+    <string name="budget_warning_both">%1$d over budget and %2$d close to the limit this month</string>
+    <string name="budget_options_title">%1$s · %2$s</string>
+    <string name="budget_option_edit">Edit budget</string>
+    <string name="budget_option_delete">Delete budget</string>
+    <string name="budget_delete_title">Delete budget?</string>
+    <string name="budget_delete_message">The %1$s budget for %2$s in %3$s will be removed. Your transactions are not affected.</string>
+    <string name="budget_deleted">Budget deleted</string>
+    <string name="budget_form_new">Set monthly budget</string>
+    <string name="budget_form_edit">Edit budget</string>
+    <string name="label_monthly_budget_amount">Monthly budget amount</string>
+    <string name="label_month_year">Month and year</string>
+    <string name="budget_form_hint">Only expense categories can have budgets. Each category can have one budget per month.</string>
+    <string name="budget_form_no_categories">You have no expense categories yet. Create one while adding an expense on the Debit screen.</string>
+    <string name="budget_form_spent">Spent so far in %1$s: %2$s</string>
+    <string name="budget_form_exists">A budget of %1$s already exists for this category and month.</string>
+    <string name="budget_saved">Budget saved</string>
+    <string name="budget_updated">Budget updated</string>
+    <string name="budget_duplicate_title">Budget already exists</string>
+    <string name="budget_duplicate_message">%1$s already has a budget of %2$s for %3$s. A category can only have one budget per month, so edit the existing one instead.</string>
+    <string name="budget_edit_existing">Edit existing</string>
+
+    <string name="pick_month">Select month</string>
+
+    <string name="reports_title">Reports</string>
+    <string name="reports_subtitle">Your financial overview.</string>
+    <string name="reports_net_savings">Net savings</string>
+    <string name="reports_total_income">Total income</string>
+    <string name="reports_total_expenses">Total expenses</string>
+    <string name="reports_saved_percent">%1$d%% saved</string>
+    <string name="reports_overspent">Overspent</string>
+    <string name="reports_no_income_tag">No income</string>
+    <string name="reports_income_vs_expenses">Income vs Expenses</string>
+    <string name="reports_expense_distribution">Expense Distribution</string>
+    <string name="reports_by_category">By category</string>
+    <string name="reports_spending_trends">Monthly Spending Trends</string>
+    <string name="reports_six_months">Last 6 months</string>
+    <string name="reports_budget_vs_actual">Budget vs Actual</string>
+    <string name="reports_center_total">Total\n%1$s</string>
+    <string name="reports_legend_value">%1$d%% · %2$s</string>
+    <string name="reports_no_data">No data for this period</string>
+    <string name="reports_empty_period">No income or expenses were recorded in this month.</string>
+    <string name="reports_empty_expenses">No expenses were recorded in this month.</string>
+    <string name="reports_empty_trend">No expenses were recorded in the six months up to this one.</string>
+    <string name="reports_empty_budgets">No budgets were set for this month.</string>
+
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">You are all caught up. Budget alerts, reminders and spending insights will appear here.</string>
+    <string name="notifications_mark_all">Mark all as read</string>
+    <string name="notifications_mark_read">Mark as read</string>
+    <string name="notifications_clear_all">Clear all</string>
+    <string name="notifications_clear_title">Clear all notifications?</string>
+    <string name="notifications_clear_message">All notifications will be removed from this account on every device.</string>
+    <string name="notifications_all_read">All notifications read</string>
+    <string name="notifications_nothing_unread">No unread notifications</string>
+    <string name="notifications_nothing_to_clear">There are no notifications to clear</string>
+    <string name="notification_deleted">Notification deleted</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="sync_now">Sync now</string>
+    <string name="syncing">Syncing…</string>
+    <string name="sync_success">Your data is up to date</string>
+    <string name="sync_failed">Sync failed. %1$s</string>
+    <string name="sync_offline_notice">Could not reach the cloud. Showing data saved on this device.</string>
+    <string name="logout_title">Log out?</string>
+    <string name="logout_message">You can log back in on any device to get your records.</string>
+
+    <plurals name="transactions_total">
+        <item quantity="one">%1$d transaction · Total %2$s</item>
+        <item quantity="other">%1$d transactions · Total %2$s</item>
+    </plurals>
+
+    <plurals name="category_count">
+        <item quantity="one">%d category</item>
+        <item quantity="other">%d categories</item>
+    </plurals>
+
+    <plurals name="budget_warning_over">
+        <item quantity="one">%d category is over budget this month</item>
+        <item quantity="other">%d categories are over budget this month</item>
+    </plurals>
+
+    <plurals name="budget_warning_near">
+        <item quantity="one">%d category is close to its limit this month</item>
+        <item quantity="other">%d categories are close to their limits this month</item>
+    </plurals>
+
+    <plurals name="notifications_unread">
+        <item quantity="one">%d unread notification</item>
+        <item quantity="other">%d unread notifications</item>
+    </plurals>
+
+    <string-array name="sort_options">
+        <item>Newest first</item>
+        <item>Oldest first</item>
+        <item>Amount: high to low</item>
+        <item>Amount: low to high</item>
+    </string-array>
+
+    <string-array name="sort_chip_labels">
+        <item>Newest</item>
+        <item>Oldest</item>
+        <item>High to low</item>
+        <item>Low to high</item>
+    </string-array>
+</resources>
