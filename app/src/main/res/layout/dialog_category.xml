@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingTop="20dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:id="@+id/tvCategoryTitle"
+            style="@style/PT.Text.DialogTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            style="@style/PT.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_category_name" />
+
+        <EditText
+            android:id="@+id/etCategoryName"
+            style="@style/PT.Input"
+            android:layout_marginTop="6dp"
+            android:hint="@string/hint_category_name"
+            android:importantForAutofill="no"
+            android:inputType="textCapWords"
+            android:maxLength="30"
+            android:maxLines="1" />
+
+        <TextView
+            style="@style/PT.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_icon" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvIcons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never" />
+
+        <TextView
+            style="@style/PT.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_category_budget" />
+
+        <EditText
+            android:id="@+id/etCategoryBudget"
+            style="@style/PT.Input"
+            android:layout_marginTop="6dp"
+            android:hint="@string/hint_budget_amount"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:maxLength="12" />
+
+        <TextView
+            android:id="@+id/tvCategoryBudgetHint"
+            style="@style/PT.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" />
+    </LinearLayout>
+</ScrollView>
