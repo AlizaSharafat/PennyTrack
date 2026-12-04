@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingTop="20dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:id="@+id/tvBudgetFormTitle"
+            style="@style/PT.Text.DialogTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout style="@style/PT.FormRow">
+
+            <TextView
+                style="@style/PT.FormLabel"
+                android:text="@string/label_category" />
+
+            <Spinner
+                android:id="@+id/spBudgetCategory"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:dropDownWidth="260dp"
+                android:popupBackground="@drawable/bg_popup"
+                android:spinnerMode="dropdown" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvBudgetCategoryError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="4dp"
+            android:text="@string/error_category"
+            android:textColor="@color/expense_red"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <TextView
+            style="@style/PT.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/label_monthly_budget_amount" />
+
+        <EditText
+            android:id="@+id/etBudgetAmount"
+            style="@style/PT.Input"
+            android:layout_marginTop="6dp"
+            android:hint="@string/hint_budget_amount"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:maxLength="12" />
+
+        <TextView
+            style="@style/PT.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/label_month_year" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                style="@style/PT.FormRow"
+                android:layout_width="0dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1.5"
+                android:paddingStart="8dp">
+
+                <Spinner
+                    android:id="@+id/spMonth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:popupBackground="@drawable/bg_popup"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/PT.FormRow"
+                android:layout_width="0dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:paddingStart="8dp">
+
+                <Spinner
+                    android:id="@+id/spYear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:popupBackground="@drawable/bg_popup"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvBudgetInfo"
+            style="@style/PT.Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="2dp" />
+    </LinearLayout>
+</ScrollView>
