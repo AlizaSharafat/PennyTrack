@@ -52,7 +52,7 @@
     <string name="gender_female">Female</string>
     <string name="gender_other">Other</string>
 
-    <string name="error_name">Enter your full name</string>
+    <string name="error_name">Enter your first and last name</string>
     <string name="error_email">Enter a valid email address</string>
     <string name="error_email_taken">An account with this email already exists</string>
     <string name="error_password_required">Enter your password</string>

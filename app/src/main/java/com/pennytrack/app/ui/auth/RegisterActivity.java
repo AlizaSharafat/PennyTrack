@@ -82,6 +82,19 @@ public class RegisterActivity extends AppCompatActivity {
         return field.getText() == null ? "" : field.getText().toString().trim();
     }
 
+    private static boolean isFullName(String name) {
+        String[] parts = name.split(" ");
+        if (parts.length < 2) {
+            return false;
+        }
+        for (String part : parts) {
+            if (!part.matches("[\\p{L}.'-]+")) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     private String selectedGender() {
         int checked = rgGender.getCheckedRadioButtonId();
         if (checked == R.id.rbMale) {
@@ -97,7 +110,7 @@ public class RegisterActivity extends AppCompatActivity {
     }
 
     private void attemptRegister() {
-        String name = value(etName);
+        String name = value(etName).replaceAll("\\s+", " ");
         String email = value(etEmail);
         String password = etPassword.getText() == null ? "" : etPassword.getText().toString();
         String confirm = etConfirm.getText() == null ? "" : etConfirm.getText().toString();
@@ -110,7 +123,7 @@ public class RegisterActivity extends AppCompatActivity {
         }
 
         boolean valid = true;
-        if (name.length() < 2) {
+        if (!isFullName(name)) {
             tilName.setError(getString(R.string.error_name));
             valid = false;
         }
